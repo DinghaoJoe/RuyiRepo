@@ -1,5 +1,5 @@
 {
-  "updated_at": "1795919457",
+  "updated_at": "1796005850",
   "supportedSoftware": {
     "riscv64": [
       {
@@ -52,6 +52,18 @@
           "cp311",
           "cp313",
           "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "Cython",
+        "version": [
+          "3.3.2"
+        ],
+        "abi": [
+          "cp310",
+          "cp311",
+          "cp312"
         ],
         "platform": "manylinux_2_38_riscv64"
       },
@@ -3956,6 +3968,18 @@
         "platform": "manylinux_2_38_riscv64"
       },
       {
+        "name": "convex",
+        "version": [
+          "0.7.0",
+          "0.8.1",
+          "0.8.0"
+        ],
+        "abi": [
+          "abi3"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
         "name": "coolprop",
         "version": [
           "8.0.0",
@@ -4916,6 +4940,16 @@
         "platform": "manylinux_2_38_riscv64"
       },
       {
+        "name": "daft",
+        "version": [
+          "0.7.18"
+        ],
+        "abi": [
+          "abi3"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
         "name": "daqp",
         "version": [
           "0.10.1",
@@ -5312,6 +5346,16 @@
           "cp312",
           "cp313",
           "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "djade",
+        "version": [
+          "1.10.0"
+        ],
+        "abi": [
+          "none"
         ],
         "platform": "manylinux_2_38_riscv64"
       },
@@ -7475,6 +7519,7 @@
           "2.5.0"
         ],
         "abi": [
+          "cp310",
           "cp311",
           "cp313"
         ],
@@ -7486,6 +7531,7 @@
           "2.6.0"
         ],
         "abi": [
+          "cp310",
           "cp311",
           "cp312",
           "cp313",
@@ -7951,6 +7997,7 @@
           "3.1.6"
         ],
         "abi": [
+          "cp310",
           "cp311",
           "cp312",
           "cp314"
@@ -7963,6 +8010,7 @@
           "3.1.7"
         ],
         "abi": [
+          "cp310",
           "cp311",
           "cp312",
           "cp313",
@@ -8029,6 +8077,7 @@
           "0.5.1"
         ],
         "abi": [
+          "cp310",
           "cp311",
           "cp312",
           "cp313",
@@ -8042,6 +8091,7 @@
           "0.6.0"
         ],
         "abi": [
+          "cp310",
           "cp311",
           "cp312",
           "cp314"
@@ -8171,6 +8221,7 @@
           "0.10.7"
         ],
         "abi": [
+          "cp310",
           "cp312",
           "cp313",
           "cp314"
@@ -8301,10 +8352,23 @@
         "name": "hiredis",
         "version": [
           "3.4.0",
-          "3.4.0.dev0",
+          "3.4.0.dev0"
+        ],
+        "abi": [
+          "cp311",
+          "cp312",
+          "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "hiredis",
+        "version": [
           "3.4.1"
         ],
         "abi": [
+          "cp310",
           "cp311",
           "cp312",
           "cp313",
@@ -8318,6 +8382,7 @@
           "3.5.0"
         ],
         "abi": [
+          "cp310",
           "cp311",
           "cp313",
           "cp314"
@@ -11477,6 +11542,18 @@
         "platform": "manylinux_2_38_riscv64"
       },
       {
+        "name": "msgspec",
+        "version": [
+          "0.23.0"
+        ],
+        "abi": [
+          "cp310",
+          "cp312",
+          "cp313"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
         "name": "multi_agent_ale_py",
         "version": [
           "0.1.10",
@@ -12865,6 +12942,18 @@
         ],
         "abi": [
           "cp311",
+          "cp312",
+          "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
+        "name": "oracledb",
+        "version": [
+          "26.2.0"
+        ],
+        "abi": [
           "cp312",
           "cp313",
           "cp314"
@@ -15280,6 +15369,20 @@
         "platform": "manylinux_2_38_riscv64"
       },
       {
+        "name": "pyinstrument",
+        "version": [
+          "5.1.4"
+        ],
+        "abi": [
+          "cp310",
+          "cp311",
+          "cp312",
+          "cp313",
+          "cp314"
+        ],
+        "platform": "manylinux_2_38_riscv64"
+      },
+      {
         "name": "pyinstrument_cext",
         "version": [
           "0.2.4"
@@ -16669,7 +16772,8 @@
         "name": "python_calamine",
         "version": [
           "0.8.3",
-          "0.9.0"
+          "0.9.0",
+          "0.10.0"
         ],
         "abi": [
           "cp311",
@@ -18028,7 +18132,8 @@
         "name": "ruff",
         "version": [
           "0.16.0",
-          "0.16.2"
+          "0.16.2",
+          "0.17.6"
         ],
         "abi": [
           "none"
@@ -19555,7 +19660,8 @@
           "1.23.1",
           "1.24.0",
           "1.25.0",
-          "1.25.2"
+          "1.25.2",
+          "1.28.0"
         ],
         "abi": [
           "abi3"
@@ -19667,7 +19773,8 @@
           "0.0.34",
           "0.0.1a26",
           "0.0.15",
-          "0.0.7"
+          "0.0.7",
+          "0.0.113"
         ],
         "abi": [
           "none"
